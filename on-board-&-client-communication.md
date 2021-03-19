@@ -2,7 +2,7 @@
 
 All messages between client and on-board begin with a command (e.g `data`) followed by a colon and then a number of parameters separated by colons.
 
-##### Retrieving Data from on-board
+## Retrieving Data from on-board
 
 The on-board collects data about the bike from the can-bus, decodes it, and makes it available for the client to request. The protocol for this is defined below. 
 
