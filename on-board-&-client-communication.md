@@ -1,12 +1,27 @@
 # Protocol
 
+All messages between client and on-board begin with a command (e.g `data`) followed by a colon and then a number of parameters separated by colons.
 
-# Retrieve Value from Data Processing
+##### Retrieving Data from on-board
 
-## Client request
-value:[value_identifier]
-e.g to request AIR_TEMPERATURE "value:AIR_TEMPERATURE"
+The on-board collects data about the bike from the can-bus, decodes it, and makes it available for the client to request. The protocol for this is defined below. 
 
-## on-board response
-value:[value_name]:[value]:[timestamp]
-e.g when request is for AIR_TEMPERATURE response is "value:AIR_TEMPERATURE:34:6054BB80"
+**Client request**
+The layout for a client request for data is structured: `data:<data_identifier>:<time_period>`
+
+* `data` specifies the type of request (this is a request for data)
+* `<data_identifier>` identifies the type of data being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
+* `<time_period>` states the time period (beginning from receipt of the message) in seconds for which this data should be collected 
+
+For example, to request AIR_TEMPERATURE `data:AIR_TEMPERATURE`
+
+**on-board response**
+The layout for the on-board's response to a client data request is `data:<data_identifier>:<data_1>:<data_1_timestamp>:<data_2>:<data_2_timestamp>:...:<data_n>:<data_n_timestamp>`
+
+* `data` specifies the type of response (this is a data response)
+* `<data_identifier>` identifies the type of data being sent e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
+* `<data_n>` is n'th data value recorded by the on-board during the time period requested
+* `<data_n_timestamp>` is the timestamp when the n'th data value was recorded
+
+
+is `value:AIR_TEMPERATURE:34:6054BB80`
