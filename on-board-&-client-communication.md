@@ -13,7 +13,7 @@ The layout for a client request for data is structured: `data:<data_identifier>:
 * `<data_identifier>` identifies the type of data being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
 * `<time_period>` states the time period (beginning from receipt of the message) in seconds for which this data should be collected 
 
-For example, to request AIR_TEMPERATURE `data:AIR_TEMPERATURE`
+An example request for air temperature over 10 seconds would look like: `data:AIR_TEMPERATURE:10`
 
 **on-board response**
 The layout for the on-board's response to a client data request is structured:
