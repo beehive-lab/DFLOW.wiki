@@ -13,7 +13,7 @@ The layout for a client request for data is structured: `data:<data_identifier>:
 * `<data_identifier>` identifies the type of data being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
 * `<time_period>` states the time period (beginning from receipt of the message) in seconds for which this data should be collected 
 
-An example request for air temperature over 10 seconds would look like: `data:AIR_TEMPERATURE:10`
+An example request for air temperature data over 10 seconds would look like: `data:AIR_TEMPERATURE:10`
 
 **on-board response**
 The layout for the on-board's response to a client data request is structured:
@@ -23,7 +23,7 @@ The layout for the on-board's response to a client data request is structured:
 * `data` specifies the type of response (this is a data response)
 * `<data_identifier>` identifies the type of data being sent e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
 * `<data_n>` is n'th data value recorded by the on-board during the time period requested
-* `<data_n_timestamp>` is the timestamp when the n'th data value was recorded
+* `<data_n_timestamp>` is the timestamp when the n'th data value was recorded (hex encoded unix timestamp?)
 
 
-is `value:AIR_TEMPERATURE:34:6054BB80`
+An example response to an air temperature request over 5 seconds might look like: `value:AIR_TEMPERATURE:34:6054BB80:34:6054BB81:36:6054BB81` depending on the sampling interview
