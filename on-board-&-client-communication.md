@@ -7,6 +7,7 @@ All messages between client and on-board begin with a command (e.g `data`) follo
 The on-board collects data about the bike from the can-bus, decodes it, and makes it available for the client to request. The protocol for this is defined below. 
 
 **Client request**
+
 The layout for a client request for data is structured: `data:<data_identifier>:<time_period>`
 
 * `data` specifies the type of request (this is a request for data)
@@ -16,6 +17,7 @@ The layout for a client request for data is structured: `data:<data_identifier>:
 An example request for air temperature data over 10 seconds would look like: `data:AIR_TEMPERATURE:10`
 
 **on-board response**
+
 The layout for the on-board's response to a client data request is structured:
 
 `data:<data_identifier>:<data_1>:<data_1_timestamp>:...:<data_n>:<data_n_timestamp>`
