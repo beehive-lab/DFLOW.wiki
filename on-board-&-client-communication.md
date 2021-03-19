@@ -16,7 +16,8 @@ The layout for a client request for data is structured: `data:<data_identifier>:
 For example, to request AIR_TEMPERATURE `data:AIR_TEMPERATURE`
 
 **on-board response**
-The layout for the on-board's response to a client data request is `data:<data_identifier>:<data_1>:<data_1_timestamp>:<data_2>:<data_2_timestamp>:...:<data_n>:<data_n_timestamp>`
+The layout for the on-board's response to a client data request is structured:
+`data:<data_identifier>:<data_1>:<data_1_timestamp>:<data_2>:<data_2_timestamp>:...:<data_n>:<data_n_timestamp>`
 
 * `data` specifies the type of response (this is a data response)
 * `<data_identifier>` identifies the type of data being sent e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
