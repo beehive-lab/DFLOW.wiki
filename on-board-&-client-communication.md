@@ -33,6 +33,6 @@ The layout for the on-board's response to a client data request is structured:
 * `<data_n_timestamp>` is the timestamp when the n'th data value was recorded (hex encoded unix timestamp?)
 
 
-An example response to an air temperature request might look like: `data:AIR_TEMPERATURE:34:6054BB80:LEAN_ANGLE:34:6054BB81` depending on the sampling interview
+An example response to an air temperature request might look like: `stream-bike-sensor-data:AIR_TEMPERATURE:34:6054BB80:LEAN_ANGLE:34:6054BB81` depending on the sampling interview
 
 NOTE: connection is not closed when data-stream is stopped
