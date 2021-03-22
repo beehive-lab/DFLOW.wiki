@@ -4,11 +4,11 @@ All messages between client and on-board begin with a command (e.g `data`) follo
 
 ## Streaming Data from on-board
 
-The on-board collects data about the bike from the can-bus, decodes it, and makes it available for the client to request. The protocol for streaming this data is defined below. 
+The on-board collects data about the bike from the can-bus, decodes it, and makes it available for the client to request.
 
 **Client data-stream request**
 
-The layout for a client request for data is structured: `stream-data:<data_identifier_1>:...:<data_identifier_n>:<start/stop>`
+The layout for a client request to stream data from the on-board is structured: `stream-data:<data_identifier_1>:...:<data_identifier_n>:<start/stop>`
 
 * `stream-data` specifies the type of request (this is a request to stream data)
 * `<data_identifier>` identifies the type of data being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
@@ -16,11 +16,9 @@ The layout for a client request for data is structured: `stream-data:<data_ident
 
 An example request to begin streaming AIR_TEMPERATURE and LEAN_ANGLE data from the on-board would look like: `data:AIR_TEMPERATURE:LEAN_ANGLE:start`
 
-When the client wishes to end the stream they simply send a a request:
-`data:AIR_TEMPERATURE:LEAN_ANGLE:stop`
-
-The client can also stop streaming individual pieces of data e.g:
-`data:AIR_TEMPERATURE:stop`
+When the client wishes to end the stream they simply send a stop request. For example
+`data:AIR_TEMPERATURE:stop` tells the on-board to stop streaming AIR_TEMPERATURE 
+(using our previous request the on-board would continue streaming LEAN_ANGLE).
 
 **on-board response**
 
