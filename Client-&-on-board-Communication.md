@@ -1,14 +1,16 @@
-# Protocol
+# Communication Basics
 
 All messages between client and on-board begin with a command (e.g `stream-bike-sensor-data`) followed by a colon and then a number of parameters separated by colons.
 
-## Streaming Data from on-board
+## Streaming Sensor Data from on-board to Client
 
-The on-board collects data about the bike from the can-bus, decodes it, and makes it available for the client to request.
+The on-board collects sensor data from the can-bus, decodes it, and makes it available for the client to stream in real time.
 
 **Client data-stream request**
 
-The layout for a client request to stream data from the on-board is structured: `stream-bike-sensor-data:<data_identifier_1>:...:<data_identifier_n>:<start/stop>`
+The client can request for the on-board to start/stop streaming sensor data of a specific type using the following message format:
+
+`stream-bike-sensor-data:<data_identifier_1>:...:<data_identifier_n>:<start/stop>`
 
 * `stream-bike-sensor-data` specifies the type of request (this is a request to stream data)
 * `<data_identifier>` identifies the type of data being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
