@@ -6,7 +6,7 @@ All messages between client and on-board begin with a command (e.g `stream-bike-
 
 The on-board collects sensor data from the can-bus, decodes it, and makes it available for the client to stream in real time.
 
-**Client data-stream request**
+**Client stream-bike-sensor-data request**
 
 The client can request for the on-board to start/stop streaming sensor data using the following message format:
 
