@@ -1,4 +1,4 @@
-# Communication Basics
+# Communication
 
 All messages between client and on-board begin with a command (e.g `stream-bike-sensor-data`) followed by a colon and then a number of parameters separated by colons.
 
