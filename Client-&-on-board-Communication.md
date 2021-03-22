@@ -22,22 +22,22 @@ An example request to begin streaming AIR_TEMPERATURE and LEAN_ANGLE data from t
 
 An example stop request would be:
 
-`data:AIR_TEMPERATURE:stop` tells the on-board to stop streaming AIR_TEMPERATURE. 
+`stream-bike-sensor-data:AIR_TEMPERATURE:stop` tells the on-board to stop streaming AIR_TEMPERATURE. 
 
 NOTE: In this example the on-board will continue streaming LEAN_ANGLE until requested to stop.
 
-**on-board response**
+**on-board Bike Sensor Data Stream**
 
-The layout for the on-board's response to a client data request is structured:
+The on-board data stream consists of regular messages with the following format.
 
-`stream-bike-sensor-data:<identifier_1>:<data_1>:<timestamp_1>:...:<identifier_n>:<data_n>:<timestamp_n>:`
+`stream-bike-sensor-data:<data_identifier_1>:<data_1>:<timestamp_1>:...:<data_identifier_n>:<data_n>:<timestamp_n>:`
 
-* `stream-bike-sensor-data` specifies the type of response (this is a data response)
-* `<identifier_1>` identifies the type of data being sent e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
-* `<data_n>` is n'th data value recorded by the on-board during the time period requested
-* `<data_n_timestamp>` is the timestamp when the n'th data value was recorded (hex encoded unix timestamp?)
+* `stream-bike-sensor-data` specifies the type of message (this is a bike sensor data stream)
+* `<data_identifier>` identifies the type of sensor data
+* `<data>` the sensor data value
+* `<timestamp>` is the timestamp when the data was recorded
 
 
-An example response to an air temperature request might look like: `stream-bike-sensor-data:AIR_TEMPERATURE:34:6054BB80:LEAN_ANGLE:34:6054BB81` depending on the sampling interview
+An example data stream in response to the AIR_TEMPERATURE, LEAN_ANGLE example from above might look like: 
 
-NOTE: connection is not closed when data-stream is stopped
+`stream-bike-sensor-data:AIR_TEMPERATURE:34:6054BB80:LEAN_ANGLE:34:6054BB81` depending on the sampling interview
