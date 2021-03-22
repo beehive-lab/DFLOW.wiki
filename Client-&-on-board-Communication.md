@@ -13,15 +13,18 @@ The client can request for the on-board to start/stop streaming sensor data usin
 `stream-bike-sensor-data:<data_identifier_1>:...:<data_identifier_n>:<start/stop>`
 
 * `stream-bike-sensor-data` specifies the type of request (this is a request to stream data)
-* `<data_identifier_n>` identifies the type of data being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
+* `<data_identifier>` identifies the type of data being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
 * `<start/stop>` whether to start streaming data or stop streaming data.
 
-An example request to begin streaming AIR_TEMPERATURE and LEAN_ANGLE data from the on-board would look like: `data:AIR_TEMPERATURE:LEAN_ANGLE:start`
+An example request to begin streaming AIR_TEMPERATURE and LEAN_ANGLE data from the on-board would look like: 
 
-When the client wishes to end the stream they simply send a stop request. 
+`stream-bike-sensor-data:AIR_TEMPERATURE:LEAN_ANGLE:start`
+
+An example stop request would be:
 
 `data:AIR_TEMPERATURE:stop` tells the on-board to stop streaming AIR_TEMPERATURE. 
-NOTE: In this example the on-board will continue streaming any other data types except AIR_TEMPERATURE
+
+NOTE: In this example the on-board will continue streaming LEAN_ANGLE until requested to stop.
 
 **on-board response**
 
