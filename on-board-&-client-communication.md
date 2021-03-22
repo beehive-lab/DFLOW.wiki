@@ -20,10 +20,10 @@ An example request for air temperature data over 10 seconds would look like: `da
 
 The layout for the on-board's response to a client data request is structured:
 
-`data:<datatype_1_identifier>:<data_1>:<data_1_timestamp>:...:<data_n>:<data_n_timestamp>`
+`data:<identifier_1>:<data_1>:<timestamp_1>:...:<identifier_n>:<data_n>:<timestamp_n>:`
 
 * `data` specifies the type of response (this is a data response)
-* `<datatype_1_identifier>` identifies the type of data being sent e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
+* `<data_type_1_identifier>` identifies the type of data being sent e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
 * `<data_n>` is n'th data value recorded by the on-board during the time period requested
 * `<data_n_timestamp>` is the timestamp when the n'th data value was recorded (hex encoded unix timestamp?)
 
