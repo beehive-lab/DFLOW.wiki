@@ -4,17 +4,23 @@ All messages between client and on-board begin with a command (e.g `data`) follo
 
 ## Retrieving Data from on-board
 
-The on-board collects data about the bike from the can-bus, decodes it, and makes it available for the client to request. The protocol for this is defined below. 
+The on-board collects data about the bike from the can-bus, decodes it, and makes it available for the client to request. The protocol for streaming this data is defined below. 
 
-**Client request**
+**Client data-stream request**
 
-The layout for a client request for data is structured: `data:<data_identifier>:<start/end>`
+The layout for a client request for data is structured: `stream-data:<data_identifier_1>:...:<data_identifier_n>:<start/stop>`
 
-* `data` specifies the type of request (this is a request for data)
+* `stream-data` specifies the type of request (this is a request to stream data)
 * `<data_identifier>` identifies the type of data being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
-* `<start/end>` start streaming data or finish streaming data to the client.
+* `<start/end>` whether to start streaming data or stop streaming data.
 
-An example request for air temperature data over 10 seconds would look like: `data:AIR_TEMPERATURE:start`
+An example request to begin streaming AIR_TEMPERATURE and LEAN_ANGLE data from the on-board would look like: `data:AIR_TEMPERATURE:LEAN_ANGLE:start`
+
+When the client wishes to end the stream they simply send a a request:
+`data:AIR_TEMPERATURE:LEAN_ANGLE:stop`
+
+The client can also stop streaming individual pieces of data e.g:
+`data:AIR_TEMPERATURE:stop`
 
 **on-board response**
 
@@ -23,9 +29,9 @@ The layout for the on-board's response to a client data request is structured:
 `data:<identifier_1>:<data_1>:<timestamp_1>:...:<identifier_n>:<data_n>:<timestamp_n>:`
 
 * `data` specifies the type of response (this is a data response)
-* `<data_type_1_identifier>` identifies the type of data being sent e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
+* `<identifier_1>` identifies the type of data being sent e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
 * `<data_n>` is n'th data value recorded by the on-board during the time period requested
 * `<data_n_timestamp>` is the timestamp when the n'th data value was recorded (hex encoded unix timestamp?)
 
 
-An example response to an air temperature request over 5 seconds might look like: `value:AIR_TEMPERATURE:34:6054BB80:34:6054BB81:36:6054BB81` depending on the sampling interview
+An example response to an air temperature request over 5 seconds might look like: `data:AIR_TEMPERATURE:34:6054BB80:34:6054BB81:36:6054BB81` depending on the sampling interview
