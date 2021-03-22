@@ -16,9 +16,10 @@ The layout for a client request to stream data from the on-board is structured: 
 
 An example request to begin streaming AIR_TEMPERATURE and LEAN_ANGLE data from the on-board would look like: `data:AIR_TEMPERATURE:LEAN_ANGLE:start`
 
-When the client wishes to end the stream they simply send a stop request. For example
-`data:AIR_TEMPERATURE:stop` tells the on-board to stop streaming AIR_TEMPERATURE 
-(using our previous request the on-board would continue streaming LEAN_ANGLE).
+When the client wishes to end the stream they simply send a stop request. 
+
+`data:AIR_TEMPERATURE:stop` tells the on-board to stop streaming AIR_TEMPERATURE. 
+NOTE: In this example the on-board will continue streaming any other data types except AIR_TEMPERATURE
 
 **on-board response**
 
