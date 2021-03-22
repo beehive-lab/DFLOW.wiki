@@ -8,22 +8,22 @@ The on-board collects data about the bike from the can-bus, decodes it, and make
 
 **Client request**
 
-The layout for a client request for data is structured: `data:<data_identifier>:<time_period>`
+The layout for a client request for data is structured: `data:<data_identifier>:<start/end>`
 
 * `data` specifies the type of request (this is a request for data)
 * `<data_identifier>` identifies the type of data being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
-* `<time_period>` states the time period (beginning from receipt of the message) in seconds for which this data should be collected 
+* `<start/end>` start streaming data or finish streaming data to the client.
 
-An example request for air temperature data over 10 seconds would look like: `data:AIR_TEMPERATURE:10`
+An example request for air temperature data over 10 seconds would look like: `data:AIR_TEMPERATURE:start`
 
 **on-board response**
 
 The layout for the on-board's response to a client data request is structured:
 
-`data:<data_identifier>:<data_1>:<data_1_timestamp>:...:<data_n>:<data_n_timestamp>`
+`data:<datatype_1_identifier>:<data_1>:<data_1_timestamp>:...:<data_n>:<data_n_timestamp>`
 
 * `data` specifies the type of response (this is a data response)
-* `<data_identifier>` identifies the type of data being sent e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
+* `<datatype_1_identifier>` identifies the type of data being sent e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
 * `<data_n>` is n'th data value recorded by the on-board during the time period requested
 * `<data_n_timestamp>` is the timestamp when the n'th data value was recorded (hex encoded unix timestamp?)
 
