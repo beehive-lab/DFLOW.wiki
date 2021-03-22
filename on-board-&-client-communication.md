@@ -10,7 +10,7 @@ The on-board collects data about the bike from the can-bus, decodes it, and make
 
 The layout for a client request to stream data from the on-board is structured: `stream-data:<data_identifier_1>:...:<data_identifier_n>:<start/stop>`
 
-* `stream-data` specifies the type of request (this is a request to stream data)
+* `stream-bike-sensor-data` specifies the type of request (this is a request to stream data)
 * `<data_identifier>` identifies the type of data being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
 * `<start/end>` whether to start streaming data or stop streaming data.
 
@@ -25,9 +25,9 @@ NOTE: In this example the on-board will continue streaming any other data types 
 
 The layout for the on-board's response to a client data request is structured:
 
-`data:<identifier_1>:<data_1>:<timestamp_1>:...:<identifier_n>:<data_n>:<timestamp_n>:`
+`stream-bike-sensor-data:<identifier_1>:<data_1>:<timestamp_1>:...:<identifier_n>:<data_n>:<timestamp_n>:`
 
-* `data` specifies the type of response (this is a data response)
+* `stream-bike-sensor-data` specifies the type of response (this is a data response)
 * `<identifier_1>` identifies the type of data being sent e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
 * `<data_n>` is n'th data value recorded by the on-board during the time period requested
 * `<data_n_timestamp>` is the timestamp when the n'th data value was recorded (hex encoded unix timestamp?)
