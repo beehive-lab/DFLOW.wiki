@@ -34,3 +34,5 @@ The layout for the on-board's response to a client data request is structured:
 
 
 An example response to an air temperature request over 5 seconds might look like: `data:AIR_TEMPERATURE:34:6054BB80:34:6054BB81:36:6054BB81` depending on the sampling interview
+
+NOTE: connection is not closed when data-stream is stopped
