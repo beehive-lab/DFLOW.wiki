@@ -13,7 +13,7 @@ The client can request for the on-board to start/stop streaming sensor data usin
 `stream-bike-sensor-data:<data_identifier_1>:...:<data_identifier_n>:<start/stop>`
 
 * `stream-bike-sensor-data` specifies the type of request (this is a request to stream data)
-* `<data_identifier>` identifies the [[type of data |Bike Sensor Data Types]] being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
+* `<data_identifier>` identifies the [[type of sensor data|Bike Sensor Data Types]] being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
 * `<start/stop>` whether to start streaming data or stop streaming data.
 
 An example request to begin streaming AIR_TEMPERATURE and LEAN_ANGLE data from the on-board would look like: 
@@ -33,7 +33,7 @@ The on-board data stream consists of regular messages with the following format.
 `stream-bike-sensor-data:<data_identifier_1>:<data_1>:<timestamp_1>:...:<data_identifier_n>:<data_n>:<timestamp_n>:`
 
 * `stream-bike-sensor-data` specifies the type of message (this is a bike sensor data stream)
-* `<data_identifier>` identifies the type of sensor data
+* `<data_identifier>` identifies [[type of sensor data|Bike Sensor Data Types]]
 * `<data>` the sensor data value
 * `<timestamp>` is the timestamp when the data was recorded
 
