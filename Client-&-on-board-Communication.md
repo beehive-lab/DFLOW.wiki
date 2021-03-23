@@ -33,10 +33,9 @@ The on-board data stream consists of regular messages with the following format.
 `stream-bike-sensor-data:<data_identifier_1>:<data_1>:<timestamp_1>:...:<data_identifier_n>:<data_n>:<timestamp_n>:`
 
 * `stream-bike-sensor-data` specifies the type of message (this is a bike sensor data stream)
-* `<data_identifier>` identifies [[type of sensor data|Bike Sensor Data Types]]
+* `<data_identifier>` identifies the [[type of sensor data|Bike Sensor Data Types]]
 * `<data>` the sensor data value
 * `<timestamp>` is the timestamp when the data was recorded
-
 
 An example data stream in response to the AIR_TEMPERATURE, LEAN_ANGLE example from above might look like: 
 
