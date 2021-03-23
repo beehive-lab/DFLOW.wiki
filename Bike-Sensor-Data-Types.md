@@ -1,4 +1,4 @@
-The following are all the different types of data collected from the bike sensors and collected by the on-board:
+The following are all the different types of data collected from the bike sensors:
 * `AIR_TEMPERATURE_PIPE` - 
 * `THROTTLE_POSITION_PIPE` - 
 * `TYRE_PRESSURE_FRONT_PIPE` - 
