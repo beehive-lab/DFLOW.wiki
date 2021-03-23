@@ -1,0 +1,22 @@
+The following are all the different types of data collected from the bike sensors and collected by the on-board:
+* `AIR_TEMPERATURE_PIPE` - 
+* `THROTTLE_POSITION_PIPE` - 
+* `TYRE_PRESSURE_FRONT_PIPE` - 
+* `TYRE_PRESSURE_REAR_PIPE` - 
+* `MOTORCYCLE_SPEED_PIPE` - 
+* `REAR_WHEEL_SPEED_PIPE` - 
+* `FRONT_WHEEL_SPEED_PIPE` - 
+* `BRAKE_REAR_ACTIVE_PIPE` - 
+* `BRAKE_FRONT_ACTIVE_PIPE` - 
+* `ABS_MODE_PIPE` - 
+* `TC_MODE_PIPE` - 
+* `THROTTLE_RESPONSE_MODE_PI` - 
+* `LEAN_ANGLE_PIPE` - 
+* `BATTERY_VOLTAGE_PIPE` - 
+* `OIL_PRESSURE_PIPE` - 
+* `GEAR_POSITION_PIPE` - 
+* `WATER_TEMPERATURE_PIPE` - 
+* `ENGINE_SPEED_PIPE` - 
+* `TIMESTAMP_PIPE` - 
+
+
