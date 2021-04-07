@@ -18,11 +18,11 @@ The client can request for the on-board to start/stop streaming sensor data usin
 
 An example request to begin streaming AIR_TEMPERATURE and LEAN_ANGLE data from the on-board would look like: 
 
-`stream-bike-sensor-data:AIR_TEMPERATURE:LEAN_ANGLE:start`
+`stream-bike-sensor-data:start:AIR_TEMPERATURE:LEAN_ANGLE`
 
 An example stop request would be:
 
-`stream-bike-sensor-data:AIR_TEMPERATURE:stop` tells the on-board to stop streaming AIR_TEMPERATURE. 
+`stream-bike-sensor-data:stop:AIR_TEMPERATURE` tells the on-board to stop streaming AIR_TEMPERATURE. 
 
 NOTE: In this example the on-board will continue streaming LEAN_ANGLE until requested to stop.
 
