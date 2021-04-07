@@ -10,11 +10,11 @@ The on-board collects sensor data from the can-bus, decodes it, and makes it ava
 
 The client can request for the on-board to start/stop streaming sensor data using the following message format:
 
-`stream-bike-sensor-data:<data_identifier_1>:...:<data_identifier_n>:<start/stop>`
+`stream-bike-sensor-data:<start/stop>:<data_identifier_1>:...:<data_identifier_n>`
 
 * `stream-bike-sensor-data` specifies the type of request (this is a request to stream data)
-* `<data_identifier>` identifies the [[type of sensor data|Bike Sensor Data Types]] being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
 * `<start/stop>` whether to start streaming data or stop streaming data.
+* `<data_identifier>` identifies the [[type of sensor data|Bike Sensor Data Types]] being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
 
 An example request to begin streaming AIR_TEMPERATURE and LEAN_ANGLE data from the on-board would look like: 
 
