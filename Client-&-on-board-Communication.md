@@ -26,6 +26,9 @@ An example stop request would be:
 
 NOTE: In this example the on-board will continue streaming LEAN_ANGLE until requested to stop.
 
+To enable the streaming of all available metrics, use `stream-bike-sensor-data:start:all`
+To stop the streaming of all metrics, use `stream-bike-sensor-data:stop:all`
+
 **on-board Bike Sensor Data Stream**
 
 The on-board data stream consists of regular messages with the following format.
@@ -40,3 +43,5 @@ The on-board data stream consists of regular messages with the following format.
 An example data stream in response to the AIR_TEMPERATURE, LEAN_ANGLE example from above might look like: 
 
 `stream-bike-sensor-data:AIR_TEMPERATURE:34:6054BB80:LEAN_ANGLE:34:6054BB81` depending on the sampling interview
+
+To stop the communication and disconnect, use `stream-bike-sensor-data:quit`
