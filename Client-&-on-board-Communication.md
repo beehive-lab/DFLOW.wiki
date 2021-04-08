@@ -28,7 +28,7 @@ NOTE: In this example the on-board will continue streaming LEAN_ANGLE until requ
 
 To enable the streaming of all available metrics, use `stream-bike-sensor-data:start:all`.
 
-To stop the streaming of all metrics, use `stream-bike-sensor-data:stop:all`
+To stop the streaming of all metrics, use `stream-bike-sensor-data:stop:all`.
 
 **on-board Bike Sensor Data Stream**
 
