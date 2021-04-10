@@ -45,8 +45,6 @@ An example data stream in response to the AIR_TEMPERATURE, LEAN_ANGLE example fr
 
 `stream-bike-sensor-data:AIR_TEMPERATURE:34:1618094675:LEAN_ANGLE:34:1618094675` depending on the sampling interview
 
-To stop the communication and disconnect, use `stream-bike-sensor-data:stop:<data_identifier_1>:...:<data_identifier_n>`
-
 ## Enabling/Disabling Encryption Between Client and On-board
 
 To turn on/off the encryption while the program is running, send `encryption:on` or `encryption:off`to the on-board software. The client must reconnect in the correct mode to complete the switch.
