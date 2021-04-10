@@ -2,7 +2,7 @@
 
 All messages between client and on-board begin with a command (e.g `stream-bike-sensor-data`) followed by a colon and then a number of parameters separated by colons.
 
-## Streaming Sensor Data from on-board to Client
+## Streaming Sensor Data From on-board to Client
 
 The on-board collects sensor data from the can-bus, decodes it, and makes it available for the client to stream in real time.
 
@@ -34,7 +34,7 @@ To stop the streaming of all metrics, use `stream-bike-sensor-data:stop:all`.
 
 The on-board data stream consists of regular messages with the following format.
 
-`stream-bike-sensor-data:<data_identifier_1>:<data_1>:<timestamp_1>:...:<data_identifier_n>:<data_n>:<timestamp_n>:`
+`stream-bike-sensor-data:start:<data_identifier_1>:<data_1>:<timestamp_1>:...:<data_identifier_n>:<data_n>:<timestamp_n>:`
 
 * `stream-bike-sensor-data` specifies the type of message (this is a bike sensor data stream)
 * `<data_identifier>` identifies the [[type of sensor data|Bike Sensor Data Types]]
@@ -43,8 +43,10 @@ The on-board data stream consists of regular messages with the following format.
 
 An example data stream in response to the AIR_TEMPERATURE, LEAN_ANGLE example from above might look like: 
 
-`stream-bike-sensor-data:AIR_TEMPERATURE:34:6054BB80:LEAN_ANGLE:34:6054BB81` depending on the sampling interview
+`stream-bike-sensor-data:start:AIR_TEMPERATURE:34:1618094675:LEAN_ANGLE:34:1618094675` depending on the sampling interview
 
-To stop the communication and disconnect, use `stream-bike-sensor-data:quit`
+To stop the communication and disconnect, use `stream-bike-sensor-data:stop:<data_identifier_1>:...:<data_identifier_n>`
 
-To turn on/off the encryption while the program is running, send `encryption:on` or `encryption:off`to the on-board software. This will make the client reconnect.
+## Enabling/Disabling Encryption Between Client and On-board
+
+To turn on/off the encryption while the program is running, send `encryption:on` or `encryption:off`to the on-board software. The client must reconnect in the correct mode to complete the switch.
