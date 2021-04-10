@@ -49,5 +49,5 @@ An example data stream in response to the AIR_TEMPERATURE, LEAN_ANGLE example fr
 
 To turn on/off the encryption while the program is running, send `encryption:on` or `encryption:off`to the on-board software. The client must reconnect in the correct mode to complete the switch.
 
-# Shutting down the on-board
-The client 
+## Shutting down the on-board
+The client can send a message `exit-application` to request for the on-board to shutdown.
