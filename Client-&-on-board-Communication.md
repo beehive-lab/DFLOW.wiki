@@ -58,7 +58,7 @@ The bandwidth both from client->on-board and from on-board->client can be measur
 3. Client then sends a message `switch-bandwidth-test` signalling that the on-board and client should switch roles.
 4. Step 2 is then performed but with on-board and client switching roles.
 5. Finally, on-board sends message `end-bandwidth-test`.
-6. The client can now use timings an quantities of data sent to approximate bandwidth in both directions
+6. The client can now use timings and quantities of data sent to approximate bandwidth in both directions
 
 ## Shutting down the on-board
 The client can send a message `exit-application` to request for the on-board to shutdown.
