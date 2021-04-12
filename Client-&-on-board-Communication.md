@@ -57,7 +57,7 @@ The bandwidth both from client->on-board and from on-board->client can be measur
 2. Client sends a series of messages to on-board which are the exact size of the buffer that both are using. The messages are constructed `bandwidth-test-data<filler_byte_1>...<filler_byte_n>`. These are read and ignored by the on-board.
 3. Client then sends a message `switch-bandwidth-test` signalling that the on-board and client should switch roles.
 4. Step 2 is then performed but with on-board and client switching roles.
-5. Finally, on-board sends message `end-bandwidth-test`
+5. Finally, on-board sends message `end-bandwidth-test`.
 6. The client can now use timings an quantities of data sent to approximate bandwidth in both directions
 
 ## Shutting down the on-board
