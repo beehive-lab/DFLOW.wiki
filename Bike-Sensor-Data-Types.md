@@ -18,5 +18,12 @@ The following are all the different types of data collected from the bike sensor
 * `WATER_TEMPERATURE`   - Float
 * `ENGINE_SPEED`        - Integer
 * `TIMESTAMP`           - <ctime>(C++) time_t
+* `ACCELERATION_X`      - Float
+* `ACCELERATION_Y`      - Float
+* `ACCELERATION_Z`      - Float
+* `CPU_USAGE`           - Float
+* `CPU_TEMPERATURE`     - Integer
+* `CPU_FREQUENCY`       - Integer
+* `MEMORY_USAGE`        - Integer
 
 
