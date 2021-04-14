@@ -77,7 +77,8 @@ The on-board profiling data stream consists of messages with the following forma
 * `<timestamp>` is the timestamp when the data was recorded
 
 An example data stream in response to the CPU_USAGE example from above might look like:
-The response will be: `stream-profiling-data:CPU_USAGE:2.354:161809743`
+
+`stream-profiling-data:CPU_USAGE:2.354:161809743`
 
 
 ## Enabling/Disabling Encryption Between Client and On-board
