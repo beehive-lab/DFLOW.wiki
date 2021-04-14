@@ -49,7 +49,7 @@ An example data stream in response to the AIR_TEMPERATURE, LEAN_ANGLE example fr
 
 The client can request profiling data, such as CPU usage and frequency. Using messages of the following format:
 
-`stream-profiling-data:start:<profiling_data_id_1>:...:<profiling_data_id_n>`
+`stream-profiling-data:<start/stop>:<profiling_data_id_1>:...:<profiling_data_id_n>`
 
 * `stream-profiling-data` specifies the type of request (this is a request to stream  profiling data)
 * `<start/stop>` whether to start streaming data or stop streaming data.
