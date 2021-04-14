@@ -45,9 +45,17 @@ An example data stream in response to the AIR_TEMPERATURE, LEAN_ANGLE example fr
 
 `stream-bike-sensor-data:AIR_TEMPERATURE:34:1618094675:LEAN_ANGLE:34:1618094675` depending on the sampling interview
 
-Similarly, the client can request profiling data, such as CPU usage and frequency. In order to do this, it should run:
+## Streaming Profiling Data From on-board to Client
 
-`stream-profiling-data:start:CPU_USAGE`
+The client can request profiling data, such as CPU usage and frequency. Using messages of the following format:
+
+`stream-profiling-data:start:<profiling_data_id_1>:...:<profiling_data_id_n>`
+
+* `stream-profiling-data` specifies the type of request (this is a request to stream data)
+* `<start/stop>` whether to start streaming data or stop streaming data.
+* `<profiling_data_id>` identifies the [[type of profiling data|Bike Sensor Data Types]] being requested e.g CPU_USAGE, MEMORY_USAGE etc...
+
+An example might be `stream-profiling-data:start:CPU_USAGE`
 
 The response will be: `stream-profiling-data:CPU_USAGE:2.354:161809743`
 
