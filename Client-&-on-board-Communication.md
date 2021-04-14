@@ -72,7 +72,7 @@ The on-board profiling data stream consists of messages with the following forma
 `stream-profiling-data:<profiling_data_id_1>:<data_1>:<timestamp_1>:...:<profiling_data_id_n>:<data_n>:<timestamp_n>:`
 
 * `stream-profiling-data` specifies the type of message (this is a stream of profiling data)
-* `<profiling_data_id_1>` identifies the [[type of sensor data|Profiling Data Types]]
+* `<profiling_data_id>` identifies the [[type of profiling data|Profiling Data Types]]
 * `<data>` the profiling data value
 * `<timestamp>` is the timestamp when the data was recorded
 
