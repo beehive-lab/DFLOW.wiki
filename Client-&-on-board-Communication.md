@@ -61,7 +61,7 @@ NOTE: as with bike sensor data streaming the on-board will continue streaming un
 
 To enable all profiling metrics, use `stream-profiling-data:start:all`
 
-To disable one profiling metric, use `stream-profiling-data:stop:CPU_USAGE`
+To disable one profiling metric, use `stream-profiling-data:stop:<profiling_data_id>`
 
 To disable streaming of all profiling metrics, use `stream-profiling-data:stop:all`
 
