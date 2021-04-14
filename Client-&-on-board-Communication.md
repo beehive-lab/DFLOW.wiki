@@ -51,19 +51,34 @@ The client can request profiling data, such as CPU usage and frequency. Using me
 
 `stream-profiling-data:start:<profiling_data_id_1>:...:<profiling_data_id_n>`
 
-* `stream-profiling-data` specifies the type of request (this is a request to stream data)
+* `stream-profiling-data` specifies the type of request (this is a request to stream  profiling data)
 * `<start/stop>` whether to start streaming data or stop streaming data.
-* `<profiling_data_id>` identifies the [[type of profiling data|Bike Sensor Data Types]] being requested e.g CPU_USAGE, MEMORY_USAGE etc...
+* `<profiling_data_id>` identifies the [[type of profiling data|Profiling Data Types]] being requested e.g CPU_USAGE, MEMORY_USAGE etc...
 
 An example might be `stream-profiling-data:start:CPU_USAGE`
 
-The response will be: `stream-profiling-data:CPU_USAGE:2.354:161809743`
+NOTE: as with bike sensor data streaming the on-board will continue streaming until requested to stop.
 
 To enable all profiling metrics, use `stream-profiling-data:start:all`
 
 To disable one profiling metric, use `stream-profiling-data:stop:CPU_USAGE`
 
-To disable streaming all profiling metrics, use `stream-profiling-data:stop:all`
+To disable streaming of all profiling metrics, use `stream-profiling-data:stop:all`
+
+**on-board Profiling Data Stream**
+
+The on-board profiling data stream consists of messages with the following format:
+
+`stream-profiling-data:<profiling_data_id_1>:<data_1>:<timestamp_1>:...:<profiling_data_id_n>:<data_n>:<timestamp_n>:`
+
+* `stream-profiling-data` specifies the type of message (this is a stream of profiling data)
+* `<profiling_data_id_1>` identifies the [[type of sensor data|Profiling Data Types]]
+* `<data>` the profiling data value
+* `<timestamp>` is the timestamp when the data was recorded
+
+An example data stream in response to the CPU_USAGE example from above might look like:
+The response will be: `stream-profiling-data:CPU_USAGE:2.354:161809743`
+
 
 ## Enabling/Disabling Encryption Between Client and On-board
 
