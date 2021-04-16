@@ -85,9 +85,9 @@ An example data stream in response to the CPU_USAGE example from above might loo
 
 To turn on/off the encryption while the program is running, send `encryption:on` or `encryption:off`to the on-board software. The client must reconnect in the correct mode to complete the switch.
 
-## Measuring Bandwidth.
+## Measuring Throughput.
 
-The bandwidth both from client->on-board and from on-board->client can be measured in the following way.
+The throughput both from client->on-board and from on-board->client can be measured in the following way.
 
 1. Client sends message `start-bandwidth-test` to on-board.
 2. Client sends a series of messages to on-board which 1024 bytes each. The messages are constructed `bandwidth-test-data<filler_byte_1>...<filler_byte_n>`. These are read and ignored by the on-board.
