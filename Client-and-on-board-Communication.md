@@ -93,7 +93,7 @@ The throughput both from client->on-board and from on-board->client can be measu
 2. Client sends a series of messages to on-board which 1024 bytes each. The messages are constructed `bandwidth-test-data<filler_byte_1>...<filler_byte_n>`. These are read and ignored by the on-board.
 3. Client then sends a message `bandwidth-test-request-confirm` signalling that the on-board should confirm to the client the data was received.
 4. On-board then sends confirmation to client `bandwidth-test-confirm`.
-5. On-board then sends client a series of `bandwidth-test-data` messages of 1024 bytes (same format as step 2) each.
+5. On-board then sends client a series of `bandwidth-test-data` messages each of 1024 bytes (same format as step 2) each.
 6. On-board then sends client `bandwidth-test-request-confirm` to request confirmation that the data from step 5 was received.
 7. Client then sends confirmation to on-board `bandwidth-test-confirm`.
 8. On-board then sends result to client `bandwidth-test-result:<throughput_result>` where <throughput_result> is a float representing the throughput from on-board to client in kilobytes per second.
