@@ -22,7 +22,7 @@ An example request to begin streaming `AIR_TEMPERATURE` and `LEAN_ANGLE` data fr
 
 An example stop request would be:
 
-`stream-bike-sensor-data:stop:AIR_TEMPERATURE` tells the on-board to stop streaming AIR_TEMPERATURE. 
+`stream-bike-sensor-data:stop:AIR_TEMPERATURE` tells the on-board to stop streaming `AIR_TEMPERATURE`. 
 
 NOTE: In this example the on-board will continue streaming `LEAN_ANGLE` until requested to stop.
 
@@ -53,7 +53,7 @@ The client can request profiling data, such as CPU usage and frequency. Using me
 
 * `stream-profiling-data` specifies the type of request (this is a request to stream  profiling data)
 * `<start/stop>` whether to start streaming data or stop streaming data.
-* `<profiling_data_id>` identifies the [[type of profiling data|Profiling Data Types]] being requested e.g CPU_USAGE, MEMORY_USAGE etc...
+* `<profiling_data_id>` identifies the [[type of profiling data|Profiling Data Types]] being requested e.g `CPU_USAGE`, `MEMORY_USAGE` etc...
 
 An example might be `stream-profiling-data:start:CPU_USAGE`
 
