@@ -1,4 +1,4 @@
-The following are all the different types of profiling data collected from the bike
+The following are all the different types of profiling data collected from the bike:
 * `CPU_USAGE`           - Float
 * `CPU_TEMPERATURE`     - Integer
 * `CPU_FREQUENCY`       - Integer
