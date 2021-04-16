@@ -85,7 +85,7 @@ An example data stream in response to the CPU_USAGE example from above might loo
 
 To turn on/off the encryption while the program is running, send `encryption:on` or `encryption:off` to the on-board software. The client must reconnect in the correct mode to complete the switch.
 
-## Measuring Throughput.
+## Measuring Throughput
 
 The throughput both from client->on-board and from on-board->client can be measured in the following way.
 
@@ -97,3 +97,12 @@ The throughput both from client->on-board and from on-board->client can be measu
 6. On-board then sends client `bandwidth-test-request-confirm` to request confirmation that the data from step 5 was received.
 7. Client then sends confirmation to on-board `bandwidth-test-confirm`.
 8. On-board then sends result to client `bandwidth-test-result:<throughput_result>` where `<throughput_result>` is a floating point number representing the throughput from on-board to client in kilobytes per second.
+
+
+## Performing Sorting Benchmark
+
+The client can request for the on-board to perform a sorting benchmark. This causes the on-board to sort a list of integers of a given size and then return the time taken.
+
+The protocol is as follows:
+1. Client sends on-board `sort-benchmark:<number_of_items>` where `<number_of_items>` is an integer representing the number of items to sort.
+2. On-board perform the requested sort and responds with `sort-benchmark-result:<time_taken>` where `<time_taken>` is a float representing the amount of time taken in seconds to execute the sort.
