@@ -76,7 +76,7 @@ The on-board profiling data stream consists of messages with the following forma
 * `<data>` the profiling data value
 * `<timestamp>` is the timestamp when the data was recorded
 
-An example data stream in response to the CPU_USAGE example from above might look like:
+An example data stream in response to the `CPU_USAGE` example from above might look like:
 
 `stream-profiling-data:CPU_USAGE:2.354:161809743`
 
