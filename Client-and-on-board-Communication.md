@@ -97,6 +97,3 @@ The bandwidth both from client->on-board and from on-board->client can be measur
 6. On-board then sends client `bandwidth-test-request-confirm` to request confirmation that the data from step 5 was received.
 7. Client then sends confirmation to on-board `bandwidth-test-confirm`.
 8. On-board then sends result to client `bandwidth-test-result:<throughput_result>` where <throughput_result> is a float representing the throughput from on-board to client in kilobytes per second.
-
-## Shutting down the on-board
-The client can send a message `exit-application` to request for the on-board to shutdown.
