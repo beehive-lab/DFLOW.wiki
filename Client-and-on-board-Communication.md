@@ -14,9 +14,9 @@ The client can request for the on-board to start/stop streaming sensor data usin
 
 * `stream-bike-sensor-data` specifies the type of request (this is a request to stream data)
 * `<start/stop>` whether to start streaming data or stop streaming data.
-* `<data_identifier>` identifies the [[type of sensor data|Bike Sensor Data Types]] being requested e.g AIR_TEMPERATURE, LEAN_ANGLE etc...
+* `<data_identifier>` identifies the [[type of sensor data|Bike Sensor Data Types]] being requested e.g `AIR_TEMPERATURE`, `LEAN_ANGLE` etc...
 
-An example request to begin streaming AIR_TEMPERATURE and LEAN_ANGLE data from the on-board would look like: 
+An example request to begin streaming `AIR_TEMPERATURE` and `LEAN_ANGLE` data from the on-board would look like: 
 
 `stream-bike-sensor-data:start:AIR_TEMPERATURE:LEAN_ANGLE`
 
@@ -24,7 +24,7 @@ An example stop request would be:
 
 `stream-bike-sensor-data:stop:AIR_TEMPERATURE` tells the on-board to stop streaming AIR_TEMPERATURE. 
 
-NOTE: In this example the on-board will continue streaming LEAN_ANGLE until requested to stop.
+NOTE: In this example the on-board will continue streaming `LEAN_ANGLE` until requested to stop.
 
 To enable the streaming of all available metrics, use `stream-bike-sensor-data:start:all`.
 
@@ -41,7 +41,7 @@ The on-board data stream consists of regular messages with the following format.
 * `<data>` the sensor data value
 * `<timestamp>` is the timestamp when the data was recorded
 
-An example data stream in response to the AIR_TEMPERATURE, LEAN_ANGLE example from above might look like: 
+An example data stream in response to the `AIR_TEMPERATURE`, `LEAN_ANGLE` example from above might look like: 
 
 `stream-bike-sensor-data:AIR_TEMPERATURE:34:1618094675:LEAN_ANGLE:34:1618094675` depending on the sampling interview
 
