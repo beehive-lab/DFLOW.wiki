@@ -105,4 +105,4 @@ The client can request for the on-board to perform a sorting benchmark. This cau
 
 The protocol is as follows:
 1. Client sends on-board `sort-benchmark:<number_of_items>` where `<number_of_items>` is an integer representing the number of items to sort.
-2. On-board perform the requested sort and responds with `sort-benchmark-result:<time_taken>` where `<time_taken>` is a float representing the amount of time taken in seconds to execute the sort.
+2. On-board performs the requested sort and responds with `sort-benchmark-result:<time_taken>` where `<time_taken>` is a float representing the amount of time taken in seconds to execute the sort.
